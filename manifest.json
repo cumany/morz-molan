@@ -1,0 +1,20 @@
+{
+  "id": "morz-molan",
+  "name": "墨栏",
+  "nameEn": "Molan",
+  "version": "1.4.4",
+  "author": "Morz",
+  "description": "明暗双版：微颗粒墨底外框、标题栏与左右侧栏（墨底色墨炭/玄青/松烟/紫檀、强调色朱红/松绿/墨蓝均可切换），亮色暖白浮动主面板，暗色笔记区从墨底派生同系深色、侧栏不变。",
+  "repo": "cumany/morz-molan",
+  "homepage": "https://github.com/cumany/morz-molan",
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "light": "theme.css",
+  "dark": "theme-dark.css",
+  "license": "MIT",
+  "preview": "preview.png",
+  "changelog": "1.4.4：补发布字段（repo/homepage/license/minAppVersion），样式无变化。\n1.4.3：封面右侧换真实界面截图局部（墨栏与暖白正文同框）；暗色代码块底色加固。\n1.4.2：封面图更新为局部效果设计图（墨栏夹纸面构图），不再使用界面截图。",
+  "minAppVersion": "0.4.0"
+}
